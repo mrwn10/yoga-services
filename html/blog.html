@@ -1,0 +1,493 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Well With Avril | Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/blog.css">
+    <link rel="icon" type="image/webp" href="../img/logo.webp">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.webp" alt="Well With Avril Logo">
+                <span class="logo-text">Well With Avril</span>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line hamburger-line-1"></span>
+                <span class="hamburger-line hamburger-line-2"></span>
+                <span class="hamburger-line hamburger-line-3"></span>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html" class="nav-link">HOME</a></li>
+                <li><a href="ourstory.html" class="nav-link">OUR STORY</a></li>
+                <li><a href="#" class="nav-link current">BLOG</a></li>
+                <li><a href="stress_aware.html" class="nav-link">5-DAY STRESS AWARENESS CHALLENGE</a></li>
+                <li class="nav-btn-container"><a href="explore.html" class="nav-btn">EXPLORE OFFERINGS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="blog-main">
+        <div class="container">
+            <!-- Blog Header -->
+            <div class="blog-header">
+                <h1 class="blog-title">Mindful Insights</h1>
+                <p class="blog-subtitle">Thoughts on wellness, mindfulness, and living with intention</p>
+            </div>
+
+            <!-- Featured Blog Post -->
+            <article class="featured-post">
+                <div class="featured-image-container">
+                    <img src="../img/blog1.jpg" alt="Befriending Stress" class="featured-image">
+                    <div class="image-date">
+                        <span class="date-day">14</span>
+                        <span class="date-month">May</span>
+                        <span class="date-year">2025</span>
+                    </div>
+                </div>
+                
+                <div class="featured-content">
+                    <div class="post-meta">
+                        <span class="post-date">May 14, 2025</span>
+                        <span class="post-category">Mindfulness</span>
+                    </div>
+                    
+                    <h2 class="featured-title">Befriending Stress: The Hidden Toll of Microstressors and How to Take Back Control</h2>
+                    
+                    <div class="post-teaser">
+                        <p class="teaser-intro">We've been Thinking About Stress All Wrong</p>
+                        <p class="teaser-text">
+                            Stress isn't always loud. Sometimes, stress hides in the quiet moments. The truth is: stress is a natural part of being human. We're not here to eliminate it entirely. Instead, the invitation is to understand it, work with it, and recognize its nuances—especially the hidden ones.
+                        </p>
+                    </div>
+                    
+                    <button class="read-more-btn" id="readMoreBtn">
+                        <span>Read Full Article</span>
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </article>
+
+            <!-- Full Article (Hidden by default) -->
+            <article class="full-article" id="fullArticle">
+                <div class="article-header">
+                    <div class="article-meta">
+                        <div class="author-info">
+                            <img src="../img/guide1.jpg" alt="Avril Dalin" class="author-image">
+                            <div>
+                                <h4 class="author-name">Avril Dalin</h4>
+                                <p class="author-role">Wellness Guide & Yoga Instructor</p>
+                            </div>
+                        </div>
+                        <div class="article-stats">
+                            <span class="reading-time"><i class="far fa-clock"></i> 8 min read</span>
+                            <span class="article-date"><i class="far fa-calendar"></i> May 14, 2025</span>
+                        </div>
+                    </div>
+                    
+                    <h1 class="article-title">Befriending Stress: The Hidden Toll of Microstressors and How to Take Back Control</h1>
+                    
+                    <div class="article-tags">
+                        <span class="tag">Stress Management</span>
+                        <span class="tag">Mindfulness</span>
+                        <span class="tag">Self-Care</span>
+                        <span class="tag">Mental Health</span>
+                    </div>
+                </div>
+
+                <div class="article-content">
+                    <div class="intro-section">
+                        <p class="lead-text">
+                            Stress isn't always loud. It doesn't always show up as a deadline, a crisis, or a breakdown. Sometimes, stress hides in the quiet moments—the skipped lunch, the 14th back-to-back meeting, or the way your breath shortens every time you say "yes" when you really mean "no."
+                        </p>
+                        <p>
+                            The truth is: stress is a natural part of being human. We're not here to eliminate it entirely. Instead, the invitation is to understand it, work with it, and recognize its nuances—especially the hidden ones.
+                        </p>
+                    </div>
+
+                    <div class="stress-types-section">
+                        <h2>Not All Stress is Bad</h2>
+                        <p>
+                            We often hear about stress in extremes. But there are actually two kinds:
+                        </p>
+                        
+                        <div class="stress-types">
+                            <div class="stress-type eustress">
+                                <h3><i class="fas fa-bolt"></i> Eustress</h3>
+                                <p>is beneficial—it energizes and motivates us. Think: preparing for a promotion or gearing up for a life-changing trip.</p>
+                            </div>
+                            
+                            <div class="stress-type distress">
+                                <h3><i class="fas fa-exclamation-triangle"></i> Distress</h3>
+                                <p>is the harmful kind—it overwhelms, depletes, and leads to burnout.</p>
+                            </div>
+                        </div>
+                        
+                        <div class="stress-diagram">
+                            <div class="venn-container">
+                                <div class="venn-circle eustress-circle">
+                                    <h4>Eustress</h4>
+                                    <ul>
+                                        <li>Motivating</li>
+                                        <li>Energizing</li>
+                                        <li>Short-term</li>
+                                        <li>Goal-oriented</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="venn-overlap">
+                                    <h5>Both are:</h5>
+                                    <ul>
+                                        <li>Natural human responses</li>
+                                        <li>Felt through the body</li>
+                                        <li>Processed in the nervous system</li>
+                                        <li>Sometimes invisible to others</li>
+                                    </ul>
+                                </div>
+                                
+                                <div class="venn-circle distress-circle">
+                                    <h4>Distress</h4>
+                                    <ul>
+                                        <li>Overwhelming</li>
+                                        <li>Depleting</li>
+                                        <li>Chronic</li>
+                                        <li>Burnout-inducing</li>
+                                    </ul>
+                                </div>
+                            </div>
+                            <p class="diagram-caption">
+                                Not all stress is the same. Some are beneficial, especially in short bursts, while some are harmful. Nonetheless, stress is natural. Both types are felt and processed through the body. And, both can sometimes be invisible or misunderstood from the outside.
+                            </p>
+                        </div>
+                        
+                        <p>
+                            But what often slips through the cracks is the chronic low-level stress we normalize every day—the kind we've learned to live with. These are the hidden stressors, and they're quietly costing us more than we realize.
+                        </p>
+                    </div>
+
+                    <div class="hidden-stressors-section">
+                        <h2>The Hidden Stressors We Overlook</h2>
+                        <p>
+                            A Harvard Business Review study identified 14 common sources of microstress—small, repeated interpersonal stressors that, while seemingly minor, accumulate over time and lead to profound emotional fatigue.
+                        </p>
+                        <p class="highlight-text">
+                            Here are a few of those hidden stressors:
+                        </p>
+                        
+                        <div class="stressors-grid">
+                            <div class="stressor-card">
+                                <i class="fas fa-user-friends"></i>
+                                <h4>Unpredictable Relationships</h4>
+                                <p>Unpredictable behavior from people we depend on</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-bullseye"></i>
+                                <h4>External Pressure</h4>
+                                <p>Pressure to pursue goals we don't fully control</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-balance-scale"></i>
+                                <h4>Values Misalignment</h4>
+                                <p>Misalignment between your values and your work</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-cloud"></i>
+                                <h4>Negative Energy</h4>
+                                <p>Negative energy from others</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-bell-slash"></i>
+                                <h4>Constant Disruptions</h4>
+                                <p>Constant disruptions to focus and flow</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-heart"></i>
+                                <h4>Emotional Responsibility</h4>
+                                <p>Feeling responsible for others' emotions</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-eye-slash"></i>
+                                <h4>Being Overlooked</h4>
+                                <p>Being overlooked or unacknowledged</p>
+                            </div>
+                            
+                            <div class="stressor-card">
+                                <i class="fas fa-mobile-alt"></i>
+                                <h4>Tech Fragmentation</h4>
+                                <p>Technology that fragments our attention</p>
+                            </div>
+                        </div>
+                        
+                        <p>
+                            On their own, these seem manageable. But they don't happen in isolation. They ripple through our nervous system, relationships, and habits—especially for women juggling high-pressure careers and caregiving roles.
+                        </p>
+                    </div>
+
+                    <div class="ripple-effect-section">
+                        <h2>The Ripple Effect</h2>
+                        <div class="story-example">
+                            <div class="story-header">
+                                <i class="fas fa-female"></i>
+                                <h3>A Typical Scenario</h3>
+                            </div>
+                            <p>
+                                Take the example of a high-achieving woman in her 20s and 30s climbing the corporate ladder. Her job is fast-paced, rewarding—and relentless. She doesn't always notice how tension builds from the small things: her manager's unpredictability, that Slack ping during her break, her growing disconnect from personal goals she's shelved for "someday."
+                            </p>
+                            <p>
+                                By the end of the week, she's not just tired—she's emotionally flatlined. She tells herself she needs rest, so she stays in to collect herself. But instead of truly recharging, she ends up doom-scrolling online and numbing out, slipping deeper into emotional disconnect. She skips her weekend yoga, avoids catching up with friends, and starts the next week already depleted.
+                            </p>
+                            <p class="key-insight">
+                                <i class="fas fa-lightbulb"></i>
+                                This isn't dramatic burnout. It's microstress in action. And it compounds over time.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="superwoman-section">
+                        <h2>The Superwoman Strain: How Success Can Mask Microstress</h2>
+                        <p>
+                            High-achieving women are especially vulnerable to this because they often carry invisible internal and external expectations. Many operate under what researchers call the <strong>Superwoman Schema</strong>: the belief that they must be strong, suppress emotion, resist vulnerability, and effortlessly succeed while balancing multiple roles in life as wife, mother, worker, homemaker, caregiver, etc.
+                        </p>
+                        <p>
+                            According to a study published in the National Library of Medicine, this chronic high-functioning exterior—especially among women of color—can contribute to long-term psychological and physiological stress. Even when they appear composed, many women are navigating an ongoing inner storm of pressure, perfectionism, and performance.
+                        </p>
+                        <div class="quote-box">
+                            <i class="fas fa-quote-left"></i>
+                            <p class="quote-text">
+                                When society praises resilience without providing real support, the cost of holding it all together goes unrecognized—until it shows up in the body, the breath, and the burnout.
+                            </p>
+                            <i class="fas fa-quote-right"></i>
+                        </div>
+                    </div>
+
+                    <div class="befriending-section">
+                        <h2>Befriending Stress: What it Really Means</h2>
+                        <p>
+                            "Befriending" stress doesn't mean tolerating or ignoring it. And it's definitely not about toxic positivity. It means building a more honest, curious relationship with how stress shows up in your life.
+                        </p>
+                        
+                        <div class="reflection-questions">
+                            <h3><i class="fas fa-question-circle"></i> Reflection Questions</h3>
+                            <ul class="questions-list">
+                                <li>What small moments in my day feel heavier than they should?</li>
+                                <li>Where do I notice tension in my body—and what might it be trying to tell me?</li>
+                                <li>What habits do I turn to when I feel emotionally overloaded?</li>
+                                <li>What boundaries (with others or myself) feel leaky or undefined?</li>
+                                <li>What would it look like to respond to stress with care instead of control?</li>
+                            </ul>
+                        </div>
+                        
+                        <p>
+                            From there, you can begin experimenting with small shifts—guided not by perfection, but by what feels nourishing. It could look like blocking time for a proper lunch. Turning off notifications outside of work. Saying no to last minute requests or that one more Zoom call. Or finally starting that breathwork practice you keep putting off.
+                        </p>
+                        <p class="key-message">
+                            <i class="fas fa-seedling"></i>
+                            You don't have to overhaul your life. You just need to start paying attention—then respond with care.
+                        </p>
+                    </div>
+
+                    <div class="conclusion-section">
+                        <h2>Final Thoughts: Stress Isn't the Enemy</h2>
+                        <p>
+                            Stress is a signal. A message. A teacher. It tells us when something's off, when we're over capacity, or when our boundaries need reinforcement.
+                        </p>
+                        <p>
+                            When we learn to befriend stress—not fear it—we start to move differently. We stop running on empty and start living with intention. And that's where true alignment begins.
+                        </p>
+                    </div>
+
+                    <div class="cta-section">
+                        <div class="cta-box">
+                            <h3><i class="fas fa-hands-helping"></i> Ready to Befriend Your Stress?</h3>
+                            <p>
+                                Start with small steps. Join us for <strong>5 Day Stress Awareness Challenge</strong> for a gentle, guided reset to help identify and shift the microstressors or hidden stress stealing your energy. Because the stress you ignore is the stress that controls you. And, the stress you befriend? That's where your power lies.
+                            </p>
+                            <a href="stress_aware.html" class="cta-button">
+                                <span>Join the 5-Day Challenge</span>
+                                <i class="fas fa-arrow-right"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="article-footer">
+                        <div class="share-section">
+                            <h4>Share this article</h4>
+                            <div class="share-buttons">
+                                <a href="#" class="share-btn facebook">
+                                    <i class="fab fa-facebook-f"></i>
+                                </a>
+                                <a href="#" class="share-btn twitter">
+                                    <i class="fab fa-twitter"></i>
+                                </a>
+                                <a href="#" class="share-btn linkedin">
+                                    <i class="fab fa-linkedin-in"></i>
+                                </a>
+                                <a href="#" class="share-btn email">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                            </div>
+                        </div>
+                        
+                        <div class="author-bio">
+                            <img src="../img/guide1.jpg" alt="Avril Dalin" class="bio-image">
+                            <div class="bio-content">
+                                <h4>About the Author</h4>
+                                <h5>Avril Dalin</h5>
+                                <p>Avril is a certified yoga instructor and holistic wellness coach dedicated to helping women navigate stress, burnout, and life transitions through mindfulness practices and self-discovery.</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <button class="close-article-btn" id="closeArticleBtn">
+                    <i class="fas fa-chevron-up"></i>
+                    <span>Show Less</span>
+                </button>
+            </article>
+
+            <!-- More Blog Posts Section -->
+            <section class="more-posts">
+                <h2 class="section-title">More Articles</h2>
+                <div class="posts-grid">
+                    <!-- Post 1 -->
+                    <article class="blog-post-card">
+                        <div class="post-image">
+                            <img src="../img/home1.webp" alt="Mindful Meditation">
+                            <div class="post-date">
+                                <span>Apr 28</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3>The Power of Breath: Finding Calm in Chaos</h3>
+                            <p>Discover simple breathing techniques that can transform your stress response in just minutes a day.</p>
+                            <a href="#" class="read-post-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <!-- Post 2 -->
+                    <article class="blog-post-card">
+                        <div class="post-image">
+                            <img src="../img/home2.webp" alt="Wellness Coaching">
+                            <div class="post-date">
+                                <span>Apr 15</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3>Setting Boundaries: The Art of Saying No</h3>
+                            <p>Learn how to establish healthy boundaries that protect your energy and support your wellbeing.</p>
+                            <a href="#" class="read-post-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                    
+                    <!-- Post 3 -->
+                    <article class="blog-post-card">
+                        <div class="post-image">
+                            <img src="../img/home3.webp" alt="Nature Retreats">
+                            <div class="post-date">
+                                <span>Apr 2</span>
+                            </div>
+                        </div>
+                        <div class="post-content">
+                            <h3>Nature as Medicine: Reconnecting with Earth</h3>
+                            <p>Explore the healing power of nature and how outdoor practices can reduce stress and anxiety.</p>
+                            <a href="#" class="read-post-link">Read Article <i class="fas fa-arrow-right"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <img src="../img/logo.webp" alt="Well With Avril Logo">
+                        <span>Well With Avril</span>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@wellwithavril.com">info@wellwithavril.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+14157159930">+1 (415) 715-9930</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <a href="https://www.instagram.com/wellwithavril/" target="_blank">@wellwithavril</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="../index.html">Home</a></li>
+                            <li><a href="ourstory.html">Our Story</a></li>
+                            <li><a href="#">Blog</a></li>
+                            <li><a href="stress_aware.html">5-Day Challenge</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Well With Avril. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Floating Reviews Button -->
+    <div class="floating-reviews-btn" id="floatingReviewsBtn">
+        <i class="fas fa-star"></i>
+        <span class="btn-text">Reviews</span>
+        <div class="pulse-ring"></div>
+    </div>
+
+    <!-- Reviews Modal -->
+    <div class="reviews-modal" id="reviewsModal">
+        <div class="modal-overlay" id="modalOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-star"></i> What Our Community Says</h3>
+                <button class="close-modal" id="closeModal">&times;</button>
+            </div>
+            <div class="modal-body" id="modalReviewsContainer">
+                <div class="loading-reviews">
+                    <i class="fas fa-spinner fa-spin"></i>
+                    <p>Loading testimonials...</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/blog.js"></script>
+</body>
+</html>

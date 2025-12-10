@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Well With Avril | Explore Offerings</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="../css/explore.css">
+    <link rel="icon" type="image/webp" href="../img/logo.webp">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="../img/logo.webp" alt="Well With Avril Logo">
+                <span class="logo-text">Well With Avril</span>
+            </div>
+            
+            <button class="hamburger" id="hamburger" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line hamburger-line-1"></span>
+                <span class="hamburger-line hamburger-line-2"></span>
+                <span class="hamburger-line hamburger-line-3"></span>
+            </button>
+            
+            <ul class="nav-links" id="nav-links">
+                <li><a href="../index.html" class="nav-link">HOME</a></li>
+                <li><a href="ourstory.html" class="nav-link">OUR STORY</a></li>
+                <li><a href="blog.html" class="nav-link">BLOG</a></li>
+                <li><a href="stress_aware.html" class="nav-link">5-DAY STRESS AWARENESS CHALLENGE</a></li>
+                <li class="nav-btn-container"><a href="explore.html" class="nav-link nav-btn current">EXPLORE OFFERINGS</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main class="explore-main">
+        <div class="container">
+            <!-- Hero Section -->
+            <section class="explore-hero">
+                <div class="hero-text-container">
+                    <h1 class="hero-title">Explore Our Offerings</h1>
+                    <p class="hero-subtitle">Find the perfect path to alignment, ease, and renewal</p>
+                </div>
+                <div class="hero-image-container">
+                    <img src="../img/ourstory.jpg" alt="Peaceful wellness setting" class="hero-image">
+                    <div class="hero-overlay"></div>
+                </div>
+            </section>
+
+            <!-- Appointment Type Filter -->
+            <section class="filter-section">
+                <h2 class="section-title">Select Appointment</h2>
+                <div class="filter-tabs">
+                    <button class="filter-tab active" data-category="all">All Offerings</button>
+                    <button class="filter-tab" data-category="coaching">Coaching</button>
+                    <button class="filter-tab" data-category="retreats">Retreats</button>
+                    <button class="filter-tab" data-category="yoga">Yoga</button>
+                    <button class="filter-tab" data-category="packages">Products & Packages</button>
+                </div>
+            </section>
+
+            <!-- Cart Indicator -->
+            <div class="cart-indicator" id="cartIndicator">
+                <i class="fas fa-shopping-cart"></i>
+                <span class="cart-count">0</span>
+                <span class="cart-text">Your cart (</span>
+                <span class="cart-count-text">0</span>
+                <span class="cart-text">)</span>
+                <button class="view-cart-btn" id="viewCartBtn">View Cart</button>
+            </div>
+
+            <!-- Offerings Grid -->
+            <div class="offerings-container">
+                <!-- COACHING CATEGORY -->
+                <div class="offering-category coaching active" data-category="coaching">
+                    <div class="category-header">
+                        <h3 class="category-title">
+                            <i class="fas fa-hands-helping"></i>
+                            Coaching
+                        </h3>
+                        <p class="category-description">Personalized guidance for transformation and growth</p>
+                    </div>
+                    
+                    <div class="offerings-grid">
+                        <!-- Clarity Coaching Call -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Clarity Coaching Call</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">45 minutes</span>
+                                    <span class="offering-price">Complimentary</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    Feeling stuck or unsure where to start? This complimentary call is a space to explore where you are, where you want to be, and how we can work together to get you there.
+                                </p>
+                                
+                                <div class="expandable-section" id="clarityDetails">
+                                    <div class="whats-included">
+                                        <h5>What to Expect</h5>
+                                        <ul class="included-list">
+                                            <li><i class="fas fa-check"></i> A guided conversation to reflect on your current challenges & goals</li>
+                                            <li><i class="fas fa-check"></i> An overview of my coaching approach & how it can support you</li>
+                                            <li><i class="fas fa-check"></i> Space to ask any questions before committing to a package</li>
+                                            <li><i class="fas fa-check"></i> A personalized next step, whether that's a coaching plan or another resource</li>
+                                        </ul>
+                                    </div>
+                                    <p class="no-pressure">No pressure, no obligations</p>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="clarityDetails">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Clarity Coaching Call" data-price="0" data-duration="45" data-type="coaching">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Coaching Session -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Coaching Session</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">30 minutes</span>
+                                    <span class="offering-price">$75.00</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    Your dedicated space for reflection, clarity, and aligned action. Each session is designed to help you navigate challenges, build momentum, and create lasting change.
+                                </p>
+                                
+                                <div class="expandable-section" id="coachingSessionDetails">
+                                    <div class="whats-included">
+                                        <h5>What to Expect</h5>
+                                        <ul class="included-list">
+                                            <li><i class="fas fa-check"></i> Supportive check-in on your progress & insights</li>
+                                            <li><i class="fas fa-check"></i> Space to explore any challenges, shifts, or new perspectives</li>
+                                            <li><i class="fas fa-check"></i> Personalized next steps</li>
+                                        </ul>
+                                        <p class="session-note">
+                                            Sessions are 20-30 minutes long. Realign, refocus, and make steady progress toward your goals.
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="coachingSessionDetails">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Coaching Session" data-price="75" data-duration="30" data-type="coaching">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- RETREATS CATEGORY -->
+                <div class="offering-category retreats active" data-category="retreats">
+                    <div class="category-header">
+                        <h3 class="category-title">
+                            <i class="fas fa-mountain"></i>
+                            Retreats
+                        </h3>
+                        <p class="category-description">Immersive experiences for deep connection and renewal</p>
+                    </div>
+                    
+                    <div class="offerings-grid">
+                        <!-- Vision Call -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Vision Call</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">45 minutes</span>
+                                    <span class="offering-price">Complimentary</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    Ready to embrace the retreat of a lifetime? Let's craft a personalized experience for you and your friends.
+                                </p>
+                                
+                                <div class="expandable-section" id="visionCallDetails">
+                                    <p>
+                                        Picture yourself immersed in nature, practicing yoga, and strengthening bonds with those closest to you. Our retreats are crafted to nurture your body, mind, and spirit.
+                                    </p>
+                                    <p>
+                                        Let's co-create the perfect experiences that will reset your energy and empower you to live more aligned and fulfilled.
+                                    </p>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="visionCallDetails">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Vision Call" data-price="0" data-duration="45" data-type="retreats">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- YOGA CATEGORY -->
+                <div class="offering-category yoga active" data-category="yoga">
+                    <div class="category-header">
+                        <h3 class="category-title">
+                            <i class="fas fa-spa"></i>
+                            Yoga
+                        </h3>
+                        <p class="category-description">Personal and group practices for mind-body harmony</p>
+                    </div>
+                    
+                    <div class="offerings-grid">
+                        <!-- Breath to Being 1:1 Yoga Experience -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Breath to Being 1:1 Yoga Experience</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">1 hour</span>
+                                    <span class="offering-price">$120.00</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    A personalized yoga experience designed to help you find balance, release tension, and reconnect with your inner calm.
+                                </p>
+                                
+                                <div class="expandable-section" id="yoga1on1Details">
+                                    <p>
+                                        This one-on-one session is tailored to your specific needs and goals, whether you're looking to build strength, increase flexibility, reduce stress, or deepen your practice.
+                                    </p>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="yoga1on1Details">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Breath to Being 1:1 Yoga" data-price="120" data-duration="60" data-type="yoga">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Together in Breath Yoga for Groups 2-5 -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Together in Breath Yoga for Special Gatherings (2-5 people)</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">1 hour 15 minutes</span>
+                                    <span class="offering-price">$260.00</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    In a world that often pulls us in every direction, this practice brings you and your loved ones back to center — together.
+                                </p>
+                                
+                                <div class="expandable-section" id="yogaGroupSmallDetails">
+                                    <p>
+                                        Whether celebrating a milestone, gathering to reconnect, or simply carving out space to pause and breathe as one, each class uniquely reflects your group's energy.
+                                    </p>
+                                    <p class="note">
+                                        <strong>Note:</strong> Classes are held at the comfort of your chosen location.
+                                    </p>
+                                    <p class="note">
+                                        Venue booking assistance is available for an extra fee. Travel fees may apply. Refer to 
+                                        <a href="https://www.wellwithavril.com/yoga#travelfees" target="_blank" class="external-link">travel fees</a>
+                                    </p>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="yogaGroupSmallDetails">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Yoga for Groups (2-5)" data-price="260" data-duration="75" data-type="yoga">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+
+                        <!-- Together in Breath Yoga for Groups 6+ -->
+                        <div class="offering-card">
+                            <div class="card-header">
+                                <h4 class="offering-title">Together in Breath Yoga for Special Gatherings (6+ people)</h4>
+                                <div class="offering-meta">
+                                    <span class="offering-duration">1 hour 15 minutes</span>
+                                    <span class="offering-price">$360.00</span>
+                                </div>
+                            </div>
+                            
+                            <div class="card-content">
+                                <p class="offering-description">
+                                    A transformative group yoga experience designed for larger gatherings to cultivate connection and mindfulness together.
+                                </p>
+                                
+                                <div class="expandable-section" id="yogaGroupLargeDetails">
+                                    <p>
+                                        This practice creates a powerful collective energy, allowing your group to sync breath, movement, and intention for a memorable shared experience.
+                                    </p>
+                                    <p class="note">
+                                        <strong>Note:</strong> Classes are held at the comfort of your chosen location.
+                                    </p>
+                                    <p class="note">
+                                        Venue booking assistance is available for an extra fee. Travel fees may apply. Refer to 
+                                        <a href="https://www.wellwithavril.com/yoga#travelfees" target="_blank" class="external-link">travel fees</a>
+                                    </p>
+                                </div>
+                                
+                                <button class="read-more-btn" data-target="yogaGroupLargeDetails">
+                                    <span class="read-more-text">Show More</span>
+                                    <i class="fas fa-chevron-down"></i>
+                                </button>
+                            </div>
+                            
+                            <div class="card-footer">
+                                <button class="book-btn" data-offering="Yoga for Groups (6+)" data-price="360" data-duration="75" data-type="yoga">
+                                    <i class="far fa-calendar-alt"></i>
+                                    <span>Book Session</span>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- PACKAGES CATEGORY -->
+                <div class="offering-category packages active" data-category="packages">
+                    <div class="category-header">
+                        <h3 class="category-title">
+                            <i class="fas fa-box-open"></i>
+                            Products & Packages
+                        </h3>
+                        <p class="category-description">Comprehensive wellness journeys and value packages</p>
+                    </div>
+                    
+                    <div class="packages-tabs">
+                        <button class="package-tab active" data-package-type="coaching-packages">Coaching Packages</button>
+                        <button class="package-tab" data-package-type="yoga-packages">Yoga Packages</button>
+                    </div>
+
+                    <!-- Coaching Packages -->
+                    <div class="packages-content coaching-packages active">
+                        <div class="packages-grid">
+                            <!-- Foundations 8 Week Coaching -->
+                            <div class="package-card">
+                                <div class="package-badge">Most Popular</div>
+                                <div class="card-header">
+                                    <h4 class="package-title">Foundations 8 Week Coaching</h4>
+                                    <div class="package-price">
+                                        <span class="monthly-price">$200/month for 3 months</span>
+                                        <span class="total-price">$600 total</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-content">
+                                    <p class="package-tagline">Your first step towards alignment</p>
+                                    <p class="package-description">
+                                        This Health & Wellness Coaching package is designed to help you create meaningful change through small, sustainable shifts.
+                                    </p>
+                                    
+                                    <div class="expandable-section" id="foundationsDetails">
+                                        <div class="whats-included">
+                                            <h5>What's Included:</h5>
+                                            <ul class="included-list">
+                                                <li><i class="fas fa-check"></i> 45-minute clarity call to set your foundation</li>
+                                                <li><i class="fas fa-check"></i> 8 weekly coaching sessions (20-30 min each)</li>
+                                                <li><i class="fas fa-check"></i> Personalized Vision Statement to guide your journey</li>
+                                                <li><i class="fas fa-check"></i> Small habit shifts & weekly action steps</li>
+                                                <li><i class="fas fa-check"></i> Ongoing support via email or voice notes</li>
+                                            </ul>
+                                        </div>
+                                        
+                                        <p class="why-note">
+                                            <strong>Why 8 weeks?</strong> Research shows this is when momentum begins, making it the ideal starting point for transformation.
+                                        </p>
+                                    </div>
+                                    
+                                    <button class="read-more-btn" data-target="foundationsDetails">
+                                        <span class="read-more-text">Show More</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <button class="add-to-cart-btn" data-package="Foundations 8 Week Coaching" data-price="600" data-type="coaching" data-months="3">
+                                        <i class="fas fa-cart-plus"></i>
+                                        <span>Add to cart</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Growth Coaching -->
+                            <div class="package-card">
+                                <div class="card-header">
+                                    <h4 class="package-title">Growth Coaching (3 months)</h4>
+                                    <div class="package-price">
+                                        <span class="monthly-price">$224/month for 5 months</span>
+                                        <span class="total-price">$1,120 total</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-content">
+                                    <p class="package-tagline">Build momentum & lasting change</p>
+                                    <p class="package-description">
+                                        This Health & Wellness Coaching package is for those ready to deepen their progress. Over 3 months, we'll refine your habits and strengthen your mindset.
+                                    </p>
+                                    
+                                    <div class="expandable-section" id="growthDetails">
+                                        <div class="whats-included">
+                                            <h5>What's Included:</h5>
+                                            <ul class="included-list">
+                                                <li><i class="fas fa-check"></i> 45-minute clarity call to map out your path</li>
+                                                <li><i class="fas fa-check"></i> 12 weekly coaching sessions (20-30 min each)</li>
+                                                <li><i class="fas fa-check"></i> Personalized Vision Statement + progress tracking</li>
+                                                <li><i class="fas fa-check"></i> Habit strategies & alignment check-ins</li>
+                                                <li><i class="fas fa-check"></i> Journaling prompts for deeper reflection</li>
+                                                <li><i class="fas fa-check"></i> Ongoing support via email or voice notes</li>
+                                                <li><i class="fas fa-check"></i> 10% off 1:1 yoga sessions</li>
+                                            </ul>
+                                        </div>
+                                        
+                                        <p class="why-note">
+                                            <strong>Why 12 weeks?</strong> Studies suggest this is when habits solidify, creating lasting transformation.
+                                        </p>
+                                    </div>
+                                    
+                                    <button class="read-more-btn" data-target="growthDetails">
+                                        <span class="read-more-text">Show More</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <button class="add-to-cart-btn" data-package="Growth Coaching (3 months)" data-price="1120" data-type="coaching" data-months="5">
+                                        <i class="fas fa-cart-plus"></i>
+                                        <span>Add to cart</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- Transformation Coaching -->
+                            <div class="package-card">
+                                <div class="card-header">
+                                    <h4 class="package-title">Transformation Coaching (6 months)</h4>
+                                    <div class="package-price">
+                                        <span class="monthly-price">$230/month for 5 months</span>
+                                        <span class="total-price">$1,150 total</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-content">
+                                    <p class="package-tagline">Sustained change for long-term transformation</p>
+                                    <p class="package-description">
+                                        This Health & Wellness Coaching package is for those seeking full behavior transformation and lifestyle integration.
+                                    </p>
+                                    
+                                    <div class="expandable-section" id="transformationDetails">
+                                        <div class="whats-included">
+                                            <h5>What's Included:</h5>
+                                            <ul class="included-list">
+                                                <li><i class="fas fa-check"></i> 45-minute clarity call to set long-term intentions</li>
+                                                <li><i class="fas fa-check"></i> 24 weekly coaching sessions (20-30 min each)</li>
+                                                <li><i class="fas fa-check"></i> Personalized Vision Statement + progress tracking</li>
+                                                <li><i class="fas fa-check"></i> Full behavior transformation & lifestyle integration</li>
+                                                <li><i class="fas fa-check"></i> Maintenance strategies to prevent setbacks</li>
+                                                <li><i class="fas fa-check"></i> Journaling prompts & visualization exercises</li>
+                                                <li><i class="fas fa-check"></i> 10% off 1:1 yoga sessions & retreats</li>
+                                                <li><i class="fas fa-check"></i> Ongoing support via email or voice notes</li>
+                                            </ul>
+                                        </div>
+                                        
+                                        <p class="why-note">
+                                            <strong>Why 24 weeks?</strong> This is the gold standard for habit maintenance and sustainable transformation.
+                                        </p>
+                                    </div>
+                                    
+                                    <button class="read-more-btn" data-target="transformationDetails">
+                                        <span class="read-more-text">Show More</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <button class="add-to-cart-btn" data-package="Transformation Coaching (6 months)" data-price="1150" data-type="coaching" data-months="5">
+                                        <i class="fas fa-cart-plus"></i>
+                                        <span>Add to cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Yoga Packages -->
+                    <div class="packages-content yoga-packages">
+                        <div class="packages-grid">
+                            <!-- 10 Session Yoga Package -->
+                            <div class="package-card">
+                                <div class="card-header">
+                                    <h4 class="package-title">10 Session Breath to Being 1:1 Yoga Package</h4>
+                                    <div class="package-price">
+                                        <span class="monthly-price">$120/month for 10 months</span>
+                                        <span class="total-price">$1,200 total</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-content">
+                                    <p class="package-description">
+                                        When life feels uncertain or like you're carrying too much, this practice invites you to pause and root back into yourself.
+                                    </p>
+                                    
+                                    <div class="expandable-section" id="yoga10Details">
+                                        <div class="package-details">
+                                            <p class="note">
+                                                <strong>Important:</strong> All sessions must be used within 182 days. Sessions are held at the client's chosen location — whether at home, at a private venue, or outdoors.
+                                            </p>
+                                            <p class="note">
+                                                Travel fees may apply. Visit 
+                                                <a href="https://www.wellwithavril.com/yoga#travelfees" target="_blank" class="external-link">travel chart</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <button class="read-more-btn" data-target="yoga10Details">
+                                        <span class="read-more-text">Show More</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <button class="add-to-cart-btn" data-package="10 Session Yoga Package" data-price="1200" data-type="yoga" data-months="10">
+                                        <i class="fas fa-cart-plus"></i>
+                                        <span>Add to cart</span>
+                                    </button>
+                                </div>
+                            </div>
+
+                            <!-- 5 Session Yoga Package -->
+                            <div class="package-card">
+                                <div class="card-header">
+                                    <h4 class="package-title">5 Session Breath to Being 1:1 Yoga Package</h4>
+                                    <div class="package-price">
+                                        <span class="monthly-price">$130/month for 5 months</span>
+                                        <span class="total-price">$650 total</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="card-content">
+                                    <p class="package-description">
+                                        When life feels uncertain or like you're carrying too much, this practice invites you to pause and root back into yourself.
+                                    </p>
+                                    
+                                    <div class="expandable-section" id="yoga5Details">
+                                        <div class="package-details">
+                                            <p class="note">
+                                                <strong>Important:</strong> All sessions must be used within 182 days. Sessions are held at the client's chosen location — whether at home, at a private venue, or outdoors.
+                                            </p>
+                                            <p class="note">
+                                                Travel fees may apply. Visit 
+                                                <a href="https://www.wellwithavril.com/yoga#travelfees" target="_blank" class="external-link">travel chart</a>
+                                            </p>
+                                        </div>
+                                    </div>
+                                    
+                                    <button class="read-more-btn" data-target="yoga5Details">
+                                        <span class="read-more-text">Show More</span>
+                                        <i class="fas fa-chevron-down"></i>
+                                    </button>
+                                </div>
+                                
+                                <div class="card-footer">
+                                    <button class="add-to-cart-btn" data-package="5 Session Yoga Package" data-price="650" data-type="yoga" data-months="5">
+                                        <i class="fas fa-cart-plus"></i>
+                                        <span>Add to cart</span>
+                                    </button>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-main">
+                    <div class="footer-logo">
+                        <img src="../img/logo.webp" alt="Well With Avril Logo">
+                        <span>Well With Avril</span>
+                    </div>
+                    
+                    <div class="footer-contact">
+                        <div class="contact-item">
+                            <i class="fas fa-envelope"></i>
+                            <a href="mailto:info@wellwithavril.com">info@wellwithavril.com</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fas fa-phone"></i>
+                            <a href="tel:+14157159930">+1 (415) 715-9930</a>
+                        </div>
+                        <div class="contact-item">
+                            <i class="fab fa-instagram"></i>
+                            <a href="https://www.instagram.com/wellwithavril/" target="_blank">@wellwithavril</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="../index.html">Home</a></li>
+                            <li><a href="ourstory.html">Our Story</a></li>
+                            <li><a href="blog.html">Blog</a></li>
+                            <li><a href="stress_aware.html">5-Day Challenge</a></li>
+                            <li><a href="explore.html">Explore Offerings</a></li>
+                        </ul>
+                    </div>
+                    
+                    <div class="footer-column">
+                        <h3>Legal</h3>
+                        <ul>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Terms & Conditions</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="footer-bottom">
+                <p>&copy; 2025 Well With Avril. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Modal -->
+    <div class="cart-modal" id="cartModal">
+        <div class="modal-overlay" id="cartOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="fas fa-shopping-cart"></i> Your Shopping Cart</h3>
+                <button class="close-modal" id="closeCartModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="cart-empty" id="cartEmpty">
+                    <i class="fas fa-shopping-basket"></i>
+                    <p>Your cart is empty</p>
+                    <p class="empty-subtext">Add offerings to get started on your wellness journey</p>
+                </div>
+                
+                <div class="cart-items" id="cartItems">
+                    <!-- Cart items will be inserted here -->
+                </div>
+                
+                <div class="cart-summary" id="cartSummary">
+                    <div class="summary-row">
+                        <span>Subtotal:</span>
+                        <span id="cartSubtotal">$0.00</span>
+                    </div>
+                    <div class="summary-row">
+                        <span>Tax:</span>
+                        <span id="cartTax">$0.00</span>
+                    </div>
+                    <div class="summary-row total">
+                        <span>Total:</span>
+                        <span id="cartTotal">$0.00</span>
+                    </div>
+                </div>
+                
+                <div class="cart-actions">
+                    <button class="continue-shopping-btn" id="continueShoppingBtn">
+                        <i class="fas fa-arrow-left"></i>
+                        Continue Shopping
+                    </button>
+                    <button class="checkout-btn" id="checkoutBtn">
+                        Proceed to Checkout
+                        <i class="fas fa-arrow-right"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Booking Modal -->
+    <div class="booking-modal" id="bookingModal">
+        <div class="modal-overlay" id="bookingOverlay"></div>
+        <div class="modal-content">
+            <div class="modal-header">
+                <h3><i class="far fa-calendar-alt"></i> Book Appointment</h3>
+                <button class="close-modal" id="closeBookingModal">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="booking-details" id="bookingDetails">
+                    <!-- Booking details will be inserted here -->
+                </div>
+                <form id="bookingForm" class="booking-form">
+                    <div class="form-group">
+                        <label for="bookingName">Full Name *</label>
+                        <input type="text" id="bookingName" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingEmail">Email Address *</label>
+                        <input type="email" id="bookingEmail" name="email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingPhone">Phone Number</label>
+                        <input type="tel" id="bookingPhone" name="phone">
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingDate">Preferred Date *</label>
+                        <input type="date" id="bookingDate" name="date" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingTime">Preferred Time *</label>
+                        <select id="bookingTime" name="time" required>
+                            <option value="">Select a time</option>
+                            <option value="09:00">9:00 AM</option>
+                            <option value="10:00">10:00 AM</option>
+                            <option value="11:00">11:00 AM</option>
+                            <option value="14:00">2:00 PM</option>
+                            <option value="15:00">3:00 PM</option>
+                            <option value="16:00">4:00 PM</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="bookingNotes">Additional Notes</label>
+                        <textarea id="bookingNotes" name="notes" rows="3" placeholder="Any special requests or information you'd like to share..."></textarea>
+                    </div>
+                    <button type="submit" class="submit-booking-btn">
+                        <i class="fas fa-paper-plane"></i>
+                        Submit Booking Request
+                    </button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <script src="../js/explore.js"></script>
+</body>
+</html>
